@@ -2,6 +2,9 @@
 
 Image Generator is a modern AI image generation desktop-style application built with Python and Gradio. Designed for creators, designers, and AI enthusiasts, it offers a clean interface, flexible model support, and powerful image generation workflows for local and experimental use.
 
+<img width="1896" height="860" alt="Screenshot 2026-06-25 070433" src="https://github.com/user-attachments/assets/dd4d974c-98f3-4733-b747-23fa16bf9b62" />
+
+
 ## Why This Project Matters
 
 This project brings together the creativity of AI image generation with a polished user experience inspired by developer tools. It is ideal for users who want to explore text-to-image generation, image editing, prompt history, and batch generation in a single application.
